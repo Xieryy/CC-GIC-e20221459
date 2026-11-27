@@ -47,7 +47,7 @@ Which device name did your volume get (`xvdf`, `nvme1n1`, ...)?
 
 ### File system and mount targets
 
-![clab-efs and its mount targets](Images/07-efs-file-system-1.png)
+![clab-efs and its mount targets](Images/07-efs-file-system.png)
 ![clab-efs and its mount targets](Images/07-efs-file-system-2.png)
 
 ### File created on instance-1

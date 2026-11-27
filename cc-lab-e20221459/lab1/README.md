@@ -54,7 +54,7 @@ ssh -i "C:\Users\cuber\.ssh\aws-lab-key-pair.pem" ec2-user@ec2-44-206-231-190.co
 
 ### Commands on the instance
 
-![Terminal commands](Images/09-challenge-terminal-1.png)
+![Terminal commands](Images/09-challenge-terminal.png)
 ![Terminal commands](Images/09-challenge-terminal-2.png)
 
 Paste the commands you ran to install the web server and create `index.html`:
